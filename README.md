@@ -4,10 +4,10 @@
 
 ## 세션
 
-1. Power Automate P0 · 메일 도착 Teams 알림
-2. Power Automate P0-1 · 이메일 감정 분석 Teams 알림
+1. Power Automate P1 · 메일 도착 Teams 알림
+2. Power Automate P2 · 이메일 감정 분석 Teams 알림
 3. Power Automate 기초
-4. Power Automate P4 · 선택 행 메일 발송 (기존 ID 유지)
+4. Power Automate P6 · 선택 행 메일 발송
 5. Copilot Studio 기초
 6. Copilot Studio 심화
 
