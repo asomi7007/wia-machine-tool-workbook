@@ -4,10 +4,8 @@
 첫 화면에서 비밀번호를 입력해야 열립니다. (AES-GCM, PBKDF2-SHA256)
 
 - `index.html` : Copilot Studio 워크북 (비밀번호 화면 + 암호화된 본문)
-- `p1.html` : Power Automate P1 · 메일 도착 Teams 알림
-- `p2.html` : Power Automate P2 · 이메일 감정 분석 Teams 알림
-- `power-automate.html` : Power Automate 워크북
-- `p6.html` : Power Automate P6 · 선택 행 메일 발송
+- `power-automate.html` : Power Automate 기초 (P1~P6)
+- `p1.html`, `p2.html`, `p6.html` : 기존 주소용 이동 페이지 (power-automate.html의 해당 장으로 보냅니다)
 - `deck.html` : 소개 발표 장표
 - `deck-power-automate.html` : Power Automate 소개 발표 장표
 - `kit/*.enc`  : 암호화된 실습 파일 (워크북 안의 다운로드 버튼으로 받습니다)

@@ -4,11 +4,8 @@
 
 ## 세션
 
-1. Power Automate P1 · 메일 도착 Teams 알림
-2. Power Automate P2 · 이메일 감정 분석 Teams 알림
-3. Power Automate 기초
-4. Power Automate P6 · 선택 행 메일 발송
-5. Copilot Studio 기초
-6. Copilot Studio 심화
+1. Power Automate 기초 (P1~P6)
+2. Copilot Studio 기초
+3. Copilot Studio 심화
 
 워크북 본문과 실습 파일은 암호화된 정적 파일로 제공됩니다. 비밀번호는 별도로 전달되며 저장소에는 포함되지 않습니다. 이 방식은 서버 인증이 아니므로 기밀 정보나 개인정보를 저장하지 마세요.
